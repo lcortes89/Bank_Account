@@ -4,13 +4,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.banco</groupId>
-    <artifactId>cuenta-bancaria</artifactId>
+    <groupId>luisa.bank</groupId>
+    <artifactId>Bank_Account</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>cuenta-bancaria</name>
-    <description>Modelo de cuenta bancaria (Cuenta, CuentaAhorros, CuentaCorriente) con tests unitarios y cobertura JaCoCo</description>
+    <name>Bank_Account</name>
+    <description>
+Bank account model (Account, SavingsAccount, CheckingAccount) with unit tests and JaCoCo coverage.</description>
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
